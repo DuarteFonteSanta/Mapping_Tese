@@ -46,3 +46,5 @@ DUMMY CLASSIFIER
 não ter o shap no training loop, separar
 
 labels reshuffle, testes de permutação (reshuffle)
+
+EXPLICABILIDADE
