@@ -25,6 +25,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest", "black", "flake8"]
+gnn-acceleration = ["torch-scatter"]
 
 [tool.setuptools.packages.find]
 where = ["."]
